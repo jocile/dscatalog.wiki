@@ -16,48 +16,38 @@ git clone https://github.com/jocile/dscatalog
 cd dscatalog/backend
 ```
 
-> Run the project backend
+> Run the project back-end
 
 ```bash
 ./mvnw spring-boot:run
 ```
 
-> The backend API will initialize in the browser
-```bash
- http://localhost:8080/
-```
+> The back-end API will initialize in the browser: <http://localhost:8080/>
 
-<!--
-> The backend API will initialize in the browser\
-> <http://localhost:8080/swagger-ui/index.html>
+<!-- Swagger-ui
+> The backend API will initialize in the browser: <http://localhost:8080/swagger-ui/index.html>\
+> and in-memory database H2 will be initialized in <http://localhost:8080/h2-console>
+-->
 
-> 🚧 The frontkend is 🚀 Under construction... 🚧
-
+> 🚧 The front-end is 🚀 Under construction... 🚧
 
 > Access
+
 ```bash
 $ cd catalog/frontend
 ```
+
 > Install dependencies
+
 ```bash
 $ yarn
 ```
+
 > Run the project frontend
+
 ```bash
 $ yarn start
 ```
 
-> The local frontend server will initialize in the browser: <http://localhost:3000>\
+> The local frontend server will initialize in the browser: <http://localhost:3000/>\
 > and Dashboard URL route will be initialized in: <http://localhost:3000/dashboard>
-
-```bash
-# Access the backend server with the following
-$ cd ../backend
-
-# Run the backend interface with
-$ ./mvnw spring-boot:run
-```
-
-> The local backend server will initialize in the browser: <http://localhost:8080/swagger-ui/index.html>\
-> and in-memory database H2 will be initialized in <http://localhost:8080/h2-console>
--->
