@@ -1,5 +1,7 @@
 # :rocket: DSCatalog
 
+![catalog](https://github.com/jocile/dscatalog/assets/45495068/acba646a-1519-4768-9ed5-111eba0ad36e)
+
 <!-- Status -->
 
 ## 🚧  Catalog 🚀 Under construction...  🚧
